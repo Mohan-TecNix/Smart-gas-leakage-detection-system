@@ -1,4 +1,3 @@
-# Smart-gas-leakage-detection-system
 # Smart Gas Leakage Detection System
 ## Components
 - ESP32
